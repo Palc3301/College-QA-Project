@@ -1,0 +1,7 @@
+com\reservas\base\BaseTest.class
+com\reservas\unit\UsuarioServiceTest.class
+com\reservas\integration\ReservasTest.class
+com\reservas\unit\ReservaServiceTest.class
+com\reservas\integration\SalasTest.class
+com\reservas\integration\UsuariosTest.class
+com\reservas\unit\SalaServiceTest.class
